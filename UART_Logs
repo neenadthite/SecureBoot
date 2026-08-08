@@ -1,0 +1,23 @@
+===================================
+Secure Bootloader Started
+=================================
+Header Address : 0x08008000
+Magic          : 0x53424F54
+Image Size     : 9052
+Image Version  : 1
+Hash Start : 0x08008100
+Hash End   : 0x0800A45B
+Size of Image Header: 256
+CMOX Ready
+Application SHA256:
+873EC13FAAE0AE149838CAB8B2F00940CB916479B69688766F66F91029EFE7FE
+
+Stored SHA256 : 873EC13FAAE0AE149838CAB8B2F00940
+
+Calc SHA256 : 873EC13FAAE0AE149838CAB8B2F00940
+
+Hash verification PASSED
+Jumping to Application...
+Application Running
+
+
