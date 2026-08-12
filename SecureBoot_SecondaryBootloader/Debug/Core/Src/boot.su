@@ -1,0 +1,2 @@
+../Core/Src/boot.c:17:6:Boot_JumpToApplication	24	static,ignoring_inline_asm
+../Core/Src/boot.c:64:6:Image_IsValidHeader	16	static

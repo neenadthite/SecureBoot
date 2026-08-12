@@ -7,7 +7,7 @@
 
 #include "image.h"
 
-#define IMAGE_HEADER_ADDR 0x08008000UL
+#define IMAGE_HEADER_ADDR 0x08010000UL
 
 const image_header_t *Image_GetHeader(void)
 {

@@ -1,0 +1,2 @@
+../Core/Src/boot.c:17:6:Boot_JumpToApplication	5
+../Core/Src/boot.c:64:6:Image_IsValidHeader	4

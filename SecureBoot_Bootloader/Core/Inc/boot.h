@@ -13,8 +13,10 @@
 
 #include "stm32f4xx_hal.h"
 
-#define APP_HEADER_ADDR      0x08008000UL
+#define APP_HEADER_ADDR      0x08010000UL
 #define APP_START_ADDR       (APP_HEADER_ADDR + sizeof(image_header_t))
+#define SECONDARY_START_ADDR 0x08004000UL
+#define SECONDARY_END_ADDR   0x08010000UL
 
 void Boot_JumpToApplication(void);
 
