@@ -1,0 +1,2 @@
+../Core/Src/primary_boot.c:18:5:Primary_ValidateSecondary	16	static
+../Core/Src/primary_boot.c:45:6:Primary_JumpToSecondary	24	static,ignoring_inline_asm

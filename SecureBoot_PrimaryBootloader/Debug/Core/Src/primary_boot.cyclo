@@ -1,0 +1,2 @@
+../Core/Src/primary_boot.c:18:5:Primary_ValidateSecondary	5
+../Core/Src/primary_boot.c:45:6:Primary_JumpToSecondary	1
